@@ -15,8 +15,7 @@
       "usages": [
         "notifEntree"
       ],
-      "prieres": null,
-      "verifie": false
+      "prieres": null
     },
     {
       "code": "V2",
@@ -33,8 +32,7 @@
       ],
       "prieres": [
         "Asr"
-      ],
-      "verifie": false
+      ]
     },
     {
       "code": "V3",
@@ -49,8 +47,7 @@
       "usages": [
         "carteDuJour"
       ],
-      "prieres": null,
-      "verifie": false
+      "prieres": null
     },
     {
       "code": "V4",
@@ -65,8 +62,7 @@
       "usages": [
         "carteDuJour"
       ],
-      "prieres": null,
-      "verifie": false
+      "prieres": null
     },
     {
       "code": "V5",
@@ -81,8 +77,7 @@
       "usages": [
         "carteDuJour"
       ],
-      "prieres": null,
-      "verifie": false
+      "prieres": null
     },
     {
       "code": "V6",
@@ -97,8 +92,7 @@
       "usages": [
         "carteDuJour"
       ],
-      "prieres": null,
-      "verifie": false
+      "prieres": null
     },
     {
       "code": "V7",
@@ -113,8 +107,7 @@
       "usages": [
         "carteDuJour"
       ],
-      "prieres": null,
-      "verifie": false
+      "prieres": null
     },
     {
       "code": "V8",
@@ -129,8 +122,7 @@
       "usages": [
         "carteDuJour"
       ],
-      "prieres": null,
-      "verifie": false
+      "prieres": null
     },
     {
       "code": "V9",
@@ -145,8 +137,7 @@
       "usages": [
         "carteDuJour"
       ],
-      "prieres": null,
-      "verifie": false
+      "prieres": null
     },
     {
       "code": "V10",
@@ -161,8 +152,7 @@
       "usages": [
         "carteDuJour"
       ],
-      "prieres": null,
-      "verifie": false
+      "prieres": null
     },
     {
       "code": "V11",
@@ -177,8 +167,7 @@
       "usages": [
         "carteDuJour"
       ],
-      "prieres": null,
-      "verifie": false
+      "prieres": null
     },
     {
       "code": "H1",
@@ -193,8 +182,7 @@
       "usages": [
         "notifEntree"
       ],
-      "prieres": null,
-      "verifie": false
+      "prieres": null
     },
     {
       "code": "H2",
@@ -209,8 +197,7 @@
       "usages": [
         "carteDuJour"
       ],
-      "prieres": null,
-      "verifie": false
+      "prieres": null
     },
     {
       "code": "H3",
@@ -225,8 +212,7 @@
       "usages": [
         "notifManquee"
       ],
-      "prieres": null,
-      "verifie": false
+      "prieres": null
     },
     {
       "code": "H4",
@@ -241,8 +227,7 @@
       "usages": [
         "carteDuJour"
       ],
-      "prieres": null,
-      "verifie": false
+      "prieres": null
     },
     {
       "code": "H5",
@@ -257,8 +242,7 @@
       "usages": [
         "carteDuJour"
       ],
-      "prieres": null,
-      "verifie": false
+      "prieres": null
     },
     {
       "code": "H6",
@@ -273,8 +257,7 @@
       "usages": [
         "carteDuJour"
       ],
-      "prieres": null,
-      "verifie": false
+      "prieres": null
     },
     {
       "code": "H7",
@@ -289,8 +272,7 @@
       "usages": [
         "carteDuJour"
       ],
-      "prieres": null,
-      "verifie": false
+      "prieres": null
     },
     {
       "code": "H8",
@@ -305,8 +287,7 @@
       "usages": [
         "carteDuJour"
       ],
-      "prieres": null,
-      "verifie": false
+      "prieres": null
     },
     {
       "code": "H9",
@@ -321,8 +302,7 @@
       "usages": [
         "carteDuJour"
       ],
-      "prieres": null,
-      "verifie": false
+      "prieres": null
     },
     {
       "code": "P1",
@@ -339,8 +319,7 @@
       ],
       "prieres": [
         "Fajr"
-      ],
-      "verifie": false
+      ]
     },
     {
       "code": "P2",
@@ -357,8 +336,7 @@
       ],
       "prieres": [
         "Fajr"
-      ],
-      "verifie": false
+      ]
     },
     {
       "code": "P3",
@@ -375,8 +353,7 @@
       ],
       "prieres": [
         "Fajr"
-      ],
-      "verifie": false
+      ]
     },
     {
       "code": "P4",
@@ -394,8 +371,7 @@
       "prieres": [
         "Fajr",
         "Asr"
-      ],
-      "verifie": false
+      ]
     },
     {
       "code": "P6",
@@ -412,8 +388,7 @@
       ],
       "prieres": [
         "Isha"
-      ],
-      "verifie": false
+      ]
     },
     {
       "code": "S1",
@@ -424,8 +399,7 @@
       "usages": [
         "notifEntree"
       ],
-      "prieres": null,
-      "verifie": false
+      "prieres": null
     },
     {
       "code": "S2",
@@ -436,8 +410,7 @@
       "usages": [
         "notifEntree"
       ],
-      "prieres": null,
-      "verifie": false
+      "prieres": null
     },
     {
       "code": "S3",
@@ -448,8 +421,7 @@
       "usages": [
         "notifEntree"
       ],
-      "prieres": null,
-      "verifie": false
+      "prieres": null
     },
     {
       "code": "S4",
@@ -460,8 +432,7 @@
       "usages": [
         "carteDuJour"
       ],
-      "prieres": null,
-      "verifie": false
+      "prieres": null
     }
   ],
   "messages": [
@@ -470,280 +441,245 @@
       "categorie": "confirmation",
       "ar": "تقبّل الله منك.",
       "fr": "Qu'Allah accepte votre prière.",
-      "en": "May Allah accept your prayer.",
-      "verifie": false
+      "en": "May Allah accept your prayer."
     },
     {
       "code": "msgConfirmation2",
       "categorie": "confirmation",
       "ar": "ما شاء الله، ثبات جميل.",
       "fr": "Belle constance, continuez ainsi.",
-      "en": "Lovely consistency, keep it up.",
-      "verifie": false
+      "en": "Lovely consistency, keep it up."
     },
     {
       "code": "msgConfirmation3",
       "categorie": "confirmation",
       "ar": "كل صلاة خطوة نحو الطمأنينة.",
       "fr": "Chaque prière est un pas vers la sérénité.",
-      "en": "Every prayer is a step towards peace.",
-      "verifie": false
+      "en": "Every prayer is a step towards peace."
     },
     {
       "code": "msgConfirmation4",
       "categorie": "confirmation",
       "ar": "موعد تمّ الوفاء به، ما شاء الله.",
       "fr": "Un rendez-vous tenu. Bravo.",
-      "en": "An appointment kept. Well done.",
-      "verifie": false
+      "en": "An appointment kept. Well done."
     },
     {
       "code": "msgManquee1",
       "categorie": "priereManquee",
       "ar": "لا بأس، الصلاة القادمة فرصة جديدة.",
       "fr": "Ce n'est pas grave : la prochaine prière est une nouvelle occasion.",
-      "en": "It's okay: the next prayer is a new chance.",
-      "verifie": false
+      "en": "It's okay: the next prayer is a new chance."
     },
     {
       "code": "msgManquee2",
       "categorie": "priereManquee",
       "ar": "كل يوم بداية جديدة.",
       "fr": "Chaque jour est un nouveau départ.",
-      "en": "Every day is a fresh start.",
-      "verifie": false
+      "en": "Every day is a fresh start."
     },
     {
       "code": "msgManquee3",
       "categorie": "priereManquee",
       "ar": "المهم هو العودة، دون لوم للنفس.",
       "fr": "L'essentiel est de revenir, sans culpabilité.",
-      "en": "What matters is coming back, without guilt.",
-      "verifie": false
+      "en": "What matters is coming back, without guilt."
     },
     {
       "code": "msgObjectifAtteint1",
       "categorie": "objectifAtteint",
       "ar": "تحقق هدف اليوم، جزاك الله خيرًا.",
       "fr": "Objectif du jour atteint, qu'Allah vous récompense.",
-      "en": "Today's goal reached, may Allah reward you.",
-      "verifie": false
+      "en": "Today's goal reached, may Allah reward you."
     },
     {
       "code": "msgObjectifAtteint2",
       "categorie": "objectifAtteint",
       "ar": "تحقق الهدف: يوم مكتمل.",
       "fr": "Objectif atteint : une journée accomplie.",
-      "en": "Goal reached: a day fulfilled.",
-      "verifie": false
+      "en": "Goal reached: a day fulfilled."
     },
     {
       "code": "msgRecord1",
       "categorie": "nouveauRecord",
       "ar": "رقم قياسي جديد: {duree} متتالية!",
       "fr": "Nouveau record : {duree} de suite !",
-      "en": "New record: {duree} in a row!",
-      "verifie": false
+      "en": "New record: {duree} in a row!"
     },
     {
       "code": "msgRecord2",
       "categorie": "nouveauRecord",
       "ar": "{duree} متتالية، أفضل نتيجة لك!",
       "fr": "{duree} consécutifs, votre meilleur résultat !",
-      "en": "{duree} in a row, your best ever!",
-      "verifie": false
+      "en": "{duree} in a row, your best ever!"
     },
     {
       "code": "msgSerie1",
       "categorie": "serieEnCours",
       "ar": "{duree} متتالية، واصل!",
       "fr": "{duree} de suite, continuez !",
-      "en": "{duree} in a row, keep going!",
-      "verifie": false
+      "en": "{duree} in a row, keep going!"
     },
     {
       "code": "msgSerie2",
       "categorie": "serieEnCours",
       "ar": "سلسلتك مستمرة: {duree}.",
       "fr": "Votre série continue : {duree}.",
-      "en": "Your streak continues: {duree}.",
-      "verifie": false
+      "en": "Your streak continues: {duree}."
     },
     {
       "code": "msgRetour1",
       "categorie": "retourApresPause",
       "ar": "سعداء بعودتك.",
       "fr": "Content de vous revoir.",
-      "en": "Good to see you again.",
-      "verifie": false
+      "en": "Good to see you again."
     },
     {
       "code": "msgRetour2",
       "categorie": "retourApresPause",
       "ar": "أهلًا بعودتك.",
       "fr": "Bon retour parmi nous.",
-      "en": "Welcome back.",
-      "verifie": false
+      "en": "Welcome back."
     },
     {
       "code": "notifRelance",
       "categorie": "notifRelance",
       "ar": "صلاة {priere} في انتظارك، ما زال في الوقت متّسع، دقائق قليلة تكفي.",
       "fr": "{priere} vous attend : il est encore temps, quelques minutes suffisent.",
-      "en": "{priere} is waiting for you: there is still time, a few minutes are enough.",
-      "verifie": false
+      "en": "{priere} is waiting for you: there is still time, a few minutes are enough."
     },
     {
       "code": "notifRelance2",
       "categorie": "notifRelance",
       "ar": "قم إلى صلاة {priere}، ففيها راحة القلب وطمأنينته.",
       "fr": "Levez-vous pour {priere} : la prière apaise le cœur.",
-      "en": "Rise for {priere}: prayer brings peace to the heart.",
-      "verifie": false
+      "en": "Rise for {priere}: prayer brings peace to the heart."
     },
     {
       "code": "notifRelance3",
       "categorie": "notifRelance",
       "ar": "صلاة {priere} خير من كل ما يشغلك الآن.",
       "fr": "{priere} vaut plus que tout ce qui vous occupe en ce moment.",
-      "en": "{priere} is worth more than anything keeping you busy right now.",
-      "verifie": false
+      "en": "{priere} is worth more than anything keeping you busy right now."
     },
     {
       "code": "notifRelance4",
       "categorie": "notifRelance",
       "ar": "خطوة صغيرة إلى سجّادتك وأجر عظيم، وقت صلاة {priere} لم يمضِ بعد.",
       "fr": "Un petit pas vers le tapis, une grande récompense : {priere} n'est pas encore passée.",
-      "en": "A small step to your prayer mat, a great reward: {priere} has not passed yet.",
-      "verifie": false
+      "en": "A small step to your prayer mat, a great reward: {priere} has not passed yet."
     },
     {
       "code": "notifRelanceDerniere",
       "categorie": "notifRelanceDerniere",
       "ar": "بقيت {priere} ويكتمل يومك ✨",
       "fr": "Plus que {priere} et votre journée est complète ✨",
-      "en": "Only {priere} left and your day is complete ✨",
-      "verifie": false
+      "en": "Only {priere} left and your day is complete ✨"
     },
     {
       "code": "notifRelanceParfaite",
       "categorie": "notifRelanceParfaite",
       "ar": "يومك كامل حتى الآن: واصل مع {priere}.",
       "fr": "Journée parfaite jusqu'ici : continuez avec {priere}.",
-      "en": "Perfect day so far: keep going with {priere}.",
-      "verifie": false
+      "en": "Perfect day so far: keep going with {priere}."
     },
     {
       "code": "notifRelanceSerie",
       "categorie": "notifRelanceSerie",
       "ar": "سلسلتك من {duree} على المحك: {priere} في انتظارك.",
       "fr": "Votre série de {duree} est en jeu : {priere} vous attend.",
-      "en": "Your {duree} streak is on the line: {priere} is waiting.",
-      "verifie": false
+      "en": "Your {duree} streak is on the line: {priere} is waiting."
     },
     {
       "code": "notifManquee1",
       "categorie": "notifManquee",
       "ar": "لم تؤكّد صلاة {priere}. لم يفت الأوان لقضائها.",
       "fr": "Vous n'avez pas confirmé {priere}. Il n'est pas trop tard pour la rattraper.",
-      "en": "You haven't confirmed {priere}. It's not too late to make it up.",
-      "verifie": false
+      "en": "You haven't confirmed {priere}. It's not too late to make it up."
     },
     {
       "code": "notifManquee2",
       "categorie": "notifManquee",
       "ar": "فاتتك صلاة {priere}، خصّص بضع دقائق لقضائها.",
       "fr": "{priere} est passée : prenez quelques minutes pour la rattraper.",
-      "en": "{priere} has passed. Take a few minutes to make it up.",
-      "verifie": false
+      "en": "{priere} has passed. Take a few minutes to make it up."
     },
     {
       "code": "notifManquee3",
       "categorie": "notifManquee",
       "ar": "الصلاة الفائتة تُقضى. صلاة {priere} في انتظارك.",
       "fr": "Une prière manquée se rattrape. {priere} vous attend.",
-      "en": "A missed prayer can be made up. {priere} is waiting for you.",
-      "verifie": false
+      "en": "A missed prayer can be made up. {priere} is waiting for you."
     },
     {
       "code": "notifManqueeSerie",
       "categorie": "notifManqueeSerie",
       "ar": "سلسلتك ({duree}) تستمر إن قضيت صلاة {priere}.",
       "fr": "Votre série de {duree} continue si vous rattrapez {priere}.",
-      "en": "Your streak ({duree}) continues if you make up {priere}.",
-      "verifie": false
+      "en": "Your streak ({duree}) continues if you make up {priere}."
     },
     {
       "code": "notifJumuaTitre",
       "categorie": "notifVendredi",
       "ar": "جمعة مباركة",
       "fr": "Jumu'a Moubarak",
-      "en": "Jumu'ah Mubarak",
-      "verifie": false
+      "en": "Jumu'ah Mubarak"
     },
     {
       "code": "notifJumuaCorps",
       "categorie": "notifVendredi",
       "ar": "اقرأ اليوم سورة الكهف وأكثر من الصلاة على النبي ﷺ. واغتسل وبكّر إلى صلاة الجمعة.",
       "fr": "Aujourd'hui, lisez la sourate Al-Kahf et multipliez les prières sur le Prophète ﷺ. Ghusl, et arrivez tôt à la prière du vendredi.",
-      "en": "Today, read Surah Al-Kahf and send abundant blessings upon the Prophet ﷺ. Take a ghusl and go early to the Friday prayer.",
-      "verifie": false
+      "en": "Today, read Surah Al-Kahf and send abundant blessings upon the Prophet ﷺ. Take a ghusl and go early to the Friday prayer."
     },
     {
       "code": "notifJumuaHadith",
       "categorie": "notifVendredi",
       "ar": "«من قرأ سورة الكهف في يوم الجمعة أضاء له من النور ما بين الجمعتين» (رواه الحاكم وصححه الألباني)",
       "fr": "« Celui qui lit la sourate Al-Kahf le jour du vendredi, une lumière l'éclairera d'un vendredi à l'autre. » (al-Hakim, authentifié par al-Albani)",
-      "en": "\"Whoever reads Surah Al-Kahf on Friday, a light will shine for him from one Friday to the next.\" (al-Hakim, graded authentic by al-Albani)",
-      "verifie": false
+      "en": "\"Whoever reads Surah Al-Kahf on Friday, a light will shine for him from one Friday to the next.\" (al-Hakim, graded authentic by al-Albani)"
     },
     {
       "code": "notifBilanParfait",
       "categorie": "notifBilan",
       "ar": "كل صلواتك! تقبّل الله منك.",
       "fr": "Toutes vos prières ! Qu'Allah les accepte.",
-      "en": "Every single prayer! May Allah accept them.",
-      "verifie": false
+      "en": "Every single prayer! May Allah accept them."
     },
     {
       "code": "notifBilanPareil",
       "categorie": "notifBilan",
       "ar": "مثل الأسبوع الماضي. ثبّتك الله.",
       "fr": "Aussi bien que la semaine dernière. Qu'Allah vous accorde la constance.",
-      "en": "As good as last week. May Allah keep you steadfast.",
-      "verifie": false
+      "en": "As good as last week. May Allah keep you steadfast."
     },
     {
       "code": "notifBilanMoins",
       "categorie": "notifBilan",
       "ar": "أقل قليلًا من الأسبوع الماضي: كل صلاة بداية جديدة.",
       "fr": "Un peu moins que la semaine dernière : chaque prière est un nouveau départ.",
-      "en": "A little less than last week: every prayer is a fresh start.",
-      "verifie": false
+      "en": "A little less than last week: every prayer is a fresh start."
     },
     {
       "code": "notifJeuneCorps",
       "categorie": "notifJeune",
       "ar": "هل تنوي الصيام؟ لا تنسَ السحور.",
       "fr": "Avez-vous l'intention de jeûner ? Pensez au souhour.",
-      "en": "Do you intend to fast? Remember suhoor.",
-      "verifie": false
+      "en": "Do you intend to fast? Remember suhoor."
     },
     {
       "code": "notifRamadanTitre",
       "categorie": "notifJeune",
       "ar": "رمضان يبدأ غدًا",
       "fr": "Ramadan commence demain",
-      "en": "Ramadan starts tomorrow",
-      "verifie": false
+      "en": "Ramadan starts tomorrow"
     },
     {
       "code": "notifRamadanCorps",
       "categorie": "notifJeune",
       "ar": "رمضان مبارك! لا تنسَ النية والسحور.",
       "fr": "Ramadan Moubarak ! N'oubliez pas l'intention et le souhour.",
-      "en": "Ramadan Mubarak! Remember your intention and suhoor.",
-      "verifie": false
+      "en": "Ramadan Mubarak! Remember your intention and suhoor."
     }
   ]
 }

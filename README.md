@@ -8,8 +8,8 @@ sans publier de nouvelle version de l'application.
 
 ## ⚠️ Avant de publier
 
-- **Chaque texte religieux doit être vérifié** (texte arabe, traduction,
-  référence) par une personne compétente. Mettre alors `"verifie": true`.
+- **Ne publier que des textes vérifiés** (texte arabe, traduction,
+  référence) : l'application les utilise tels quels, dès le lendemain.
 - Ce dépôt doit rester modifiable **par toi seul** : ce qui est publié ici
   arrive directement sur le téléphone de tous les utilisateurs.
 - Augmenter `"version"` de 1 à chaque modification.
@@ -34,8 +34,7 @@ sans publier de nouvelle version de l'application.
         "en": "Quran, An-Nisa 4:103"
       },
       "usages": ["notifEntree"],
-      "prieres": null,
-      "verifie": true
+      "prieres": null
     }
   ]
 }
@@ -48,7 +47,6 @@ sans publier de nouvelle version de l'application.
 | `source` | Référence dans les trois langues, ou `null` pour une phrase simple. |
 | `usages` | Où le message apparaît : `notifEntree` (notification « C'est l'heure de… » et relances), `notifManquee` (prière manquée), `carteDuJour` (carte « Rappel du jour » de l'accueil). |
 | `prieres` | `null` : toutes les prières ; sinon une liste parmi `Fajr`, `Dhuhr`, `Asr`, `Maghrib`, `Isha`. |
-| `verifie` | `true` une fois le texte vérifié. |
 
 ## Section `messages` : encouragements et notifications
 
@@ -58,8 +56,7 @@ sans publier de nouvelle version de l'application.
   "categorie": "notifRelance",
   "ar": "قم إلى صلاة {priere}، ففيها راحة القلب وطمأنينته.",
   "fr": "Levez-vous pour {priere} : la prière apaise le cœur.",
-  "en": "Rise for {priere}: prayer brings peace to the heart.",
-  "verifie": false
+  "en": "Rise for {priere}: prayer brings peace to the heart."
 }
 ```
 
@@ -85,8 +82,22 @@ employer **toutes** les variables de sa catégorie, et aucune autre :
 | `notifJeune` | Veille d'un jour de jeûne, de Ramadan | — |
 
 Ajouter un message : une nouvelle entrée avec un code inédit et une
-catégorie existante. Le validateur refuse une variable manquante ou
-inconnue.
+catégorie existante ; l'application les fait tourner (un par jour, ou par
+notification). Exception : dans `notifVendredi`, `notifBilan` et
+`notifJeune`, chaque code a un rôle fixe (titre, texte…) : on peut en
+modifier le texte, pas en ajouter. Le validateur refuse une variable
+manquante ou inconnue.
+
+## Ce que fait l'application
+
+- Une fois par jour, elle télécharge `messages.json` et regarde `version`.
+- Version plus grande que la sienne, et fichier valide : la liste du
+  fichier **remplace** l'ancienne (un message supprimé ici disparaît).
+- Même version, fichier invalide ou pas d'internet : rien ne change.
+- Une catégorie absente ou vide : l'application utilise ses messages
+  intégrés pour cette catégorie.
+- Les notifications déjà programmées gardent leur texte jusqu'à la
+  prochaine ouverture de l'application.
 
 ## Modifier depuis le téléphone ou le navigateur
 

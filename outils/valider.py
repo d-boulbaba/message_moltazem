@@ -36,6 +36,13 @@ CATEGORIES = {
     "notifBilan": set(),
     "notifJeune": set(),
 }
+# Catégories dont chaque message a un rôle fixe, désigné par son code : on
+# peut en modifier le texte, pas en ajouter.
+CODES_FIXES = {
+    "notifVendredi": {"notifJumuaTitre", "notifJumuaCorps", "notifJumuaHadith"},
+    "notifBilan": {"notifBilanParfait", "notifBilanPareil", "notifBilanMoins"},
+    "notifJeune": {"notifJeuneCorps", "notifRamadanTitre", "notifRamadanCorps"},
+}
 CODE_MESSAGE = re.compile(r"^[a-zA-Z][a-zA-Z0-9]{0,40}$")
 VARIABLE = re.compile(r"\{(\w*)\}")
 CODE = re.compile(r"^[A-Z][A-Z0-9]{0,9}$")
@@ -92,8 +99,6 @@ def erreurs(contenu):
             not isinstance(prieres, list) or not set(prieres) <= PRIERES
         ):
             yield f"{ou} : « prieres » null ou parmi {sorted(PRIERES)}"
-        if not isinstance(r.get("verifie"), bool):
-            yield f"{ou} : « verifie » doit valoir true ou false"
 
     yield from _messages(contenu.get("messages"))
 
@@ -124,6 +129,9 @@ def _messages(messages):
         if categorie not in CATEGORIES:
             yield f"{ou} : « categorie » parmi {sorted(CATEGORIES)}"
             continue
+        fixes = CODES_FIXES.get(categorie)
+        if fixes is not None and code not in fixes:
+            yield f"{ou} : dans « {categorie} », codes possibles {sorted(fixes)}"
         attendues = CATEGORIES[categorie]
         for langue in LANGUES:
             texte = m.get(langue)
@@ -135,8 +143,6 @@ def _messages(messages):
                         f"{ou}.{langue} : variables {sorted(trouvees)}, "
                         f"attendues {sorted(attendues)}"
                     )
-        if not isinstance(m.get("verifie"), bool):
-            yield f"{ou} : « verifie » doit valoir true ou false"
 
 
 def _texte(valeur, ou):
@@ -162,11 +168,9 @@ def main():
     if liste:
         print(f"{len(liste)} erreur(s) : fichier refusé.")
         return 1
-    tous = contenu["rappels"] + contenu.get("messages", [])
-    verifies = sum(1 for r in tous if r["verifie"])
     print(
         f"OK : version {contenu['version']}, {len(contenu['rappels'])} rappels, "
-        f"{len(contenu.get('messages', []))} messages ({verifies} vérifiés)."
+        f"{len(contenu.get('messages', []))} messages."
     )
     return 0
 
