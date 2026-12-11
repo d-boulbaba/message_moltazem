@@ -1,7 +1,8 @@
 # message_moltazem
 
-Messages (versets, hadiths, phrases d'encouragement) de l'application
-**Moltazem**. L'application télécharge `messages.json` une fois par jour et
+Tous les messages de l'application **Moltazem** : versets, hadiths,
+encouragements affichés dans l'application et textes des notifications.
+L'application télécharge `messages.json` une fois par jour et
 garde une copie sur le téléphone : modifier ce fichier change les messages
 sans publier de nouvelle version de l'application.
 
@@ -49,10 +50,49 @@ sans publier de nouvelle version de l'application.
 | `prieres` | `null` : toutes les prières ; sinon une liste parmi `Fajr`, `Dhuhr`, `Asr`, `Maghrib`, `Isha`. |
 | `verifie` | `true` une fois le texte vérifié. |
 
+## Section `messages` : encouragements et notifications
+
+```json
+{
+  "code": "notifRelance2",
+  "categorie": "notifRelance",
+  "ar": "قم إلى صلاة {priere}، ففيها راحة القلب وطمأنينته.",
+  "fr": "Levez-vous pour {priere} : la prière apaise le cœur.",
+  "en": "Rise for {priere}: prayer brings peace to the heart.",
+  "verifie": false
+}
+```
+
+Les mots entre accolades sont remplacés par l'application. Un texte doit
+employer **toutes** les variables de sa catégorie, et aucune autre :
+
+| Catégorie | Où | Variables |
+|---|---|---|
+| `confirmation` | Après « J'ai prié » | — |
+| `priereManquee` | Une prière vient d'être manquée | — |
+| `objectifAtteint` | Les 5 prières du jour faites | — |
+| `nouveauRecord` | Nouveau record de série | `{duree}` (« 9 jours ») |
+| `serieEnCours` | Série en cours | `{duree}` |
+| `retourApresPause` | Retour après des jours d'absence | — |
+| `notifRelance` | Relance de notification | `{priere}` |
+| `notifRelanceDerniere` | Relance de la dernière prière du jour | `{priere}` |
+| `notifRelanceParfaite` | Relance quand la journée est parfaite jusque-là | `{priere}` |
+| `notifRelanceSerie` | Relance quand une série est en cours | `{duree}`, `{priere}` |
+| `notifManquee` | Encouragement à rattraper une prière | `{priere}` |
+| `notifManqueeSerie` | Idem, avec une série en cours | `{duree}`, `{priere}` |
+| `notifVendredi` | Rappel du vendredi (titre, texte, hadith) | — |
+| `notifBilan` | Bilan de la semaine (parfait, pareil, moins) | — |
+| `notifJeune` | Veille d'un jour de jeûne, de Ramadan | — |
+
+Ajouter un message : une nouvelle entrée avec un code inédit et une
+catégorie existante. Le validateur refuse une variable manquante ou
+inconnue.
+
 ## Modifier depuis le téléphone ou le navigateur
 
 Sur GitHub : ouvrir `messages.json` → icône crayon → modifier → *Commit
 changes*. Vérifier ensuite la coche verte dans l'onglet *Actions*.
 
-La liste de départ (29 rappels) reprend celle intégrée à l'application
-(`lib/data/contenu/rappels.dart` du dépôt `moltazem`), encore à vérifier.
+La liste de départ (29 rappels, 35 messages) reprend celle intégrée à
+l'application (`tool/exporter_messages.dart` du dépôt `moltazem`), encore à
+vérifier.

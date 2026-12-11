@@ -16,6 +16,28 @@ PRIERES = {"Fajr", "Dhuhr", "Asr", "Maghrib", "Isha"}
 LANGUES = ("ar", "fr", "en")
 LONGUEUR_MAX = 400
 RAPPELS_MAX = 500
+MESSAGES_MAX = 500
+# Variables remplacées par l'application, par catégorie de message : un texte
+# doit les employer toutes, et aucune autre.
+CATEGORIES = {
+    "confirmation": set(),
+    "priereManquee": set(),
+    "objectifAtteint": set(),
+    "nouveauRecord": {"duree"},
+    "serieEnCours": {"duree"},
+    "retourApresPause": set(),
+    "notifRelance": {"priere"},
+    "notifRelanceDerniere": {"priere"},
+    "notifRelanceParfaite": {"priere"},
+    "notifRelanceSerie": {"duree", "priere"},
+    "notifManquee": {"priere"},
+    "notifManqueeSerie": {"duree", "priere"},
+    "notifVendredi": set(),
+    "notifBilan": set(),
+    "notifJeune": set(),
+}
+CODE_MESSAGE = re.compile(r"^[a-zA-Z][a-zA-Z0-9]{0,40}$")
+VARIABLE = re.compile(r"\{(\w*)\}")
 CODE = re.compile(r"^[A-Z][A-Z0-9]{0,9}$")
 # Du texte seulement : ni lien, ni balise.
 INTERDIT = re.compile(r"(https?://|www\.|<[a-zA-Z/])")
@@ -73,6 +95,49 @@ def erreurs(contenu):
         if not isinstance(r.get("verifie"), bool):
             yield f"{ou} : « verifie » doit valoir true ou false"
 
+    yield from _messages(contenu.get("messages"))
+
+
+def _messages(messages):
+    if messages is None:
+        return
+    if not isinstance(messages, list):
+        yield "« messages » doit être une liste"
+        return
+    if len(messages) > MESSAGES_MAX:
+        yield f"au plus {MESSAGES_MAX} messages"
+    vus = set()
+    for i, m in enumerate(messages):
+        ou = f"message n° {i + 1}"
+        if not isinstance(m, dict):
+            yield f"{ou} : doit être un objet"
+            continue
+        code = m.get("code")
+        if not isinstance(code, str) or not CODE_MESSAGE.match(code):
+            yield f"{ou} : « code » invalide (lettres et chiffres)"
+        elif code in vus:
+            yield f"{ou} : code {code} en double"
+        else:
+            vus.add(code)
+            ou = code
+        categorie = m.get("categorie")
+        if categorie not in CATEGORIES:
+            yield f"{ou} : « categorie » parmi {sorted(CATEGORIES)}"
+            continue
+        attendues = CATEGORIES[categorie]
+        for langue in LANGUES:
+            texte = m.get(langue)
+            yield from _texte(texte, f"{ou}.{langue}")
+            if isinstance(texte, str):
+                trouvees = set(VARIABLE.findall(texte))
+                if trouvees != attendues:
+                    yield (
+                        f"{ou}.{langue} : variables {sorted(trouvees)}, "
+                        f"attendues {sorted(attendues)}"
+                    )
+        if not isinstance(m.get("verifie"), bool):
+            yield f"{ou} : « verifie » doit valoir true ou false"
+
 
 def _texte(valeur, ou):
     if not isinstance(valeur, str) or not valeur.strip():
@@ -97,11 +162,11 @@ def main():
     if liste:
         print(f"{len(liste)} erreur(s) : fichier refusé.")
         return 1
-    rappels = contenu["rappels"]
-    verifies = sum(1 for r in rappels if r["verifie"])
+    tous = contenu["rappels"] + contenu.get("messages", [])
+    verifies = sum(1 for r in tous if r["verifie"])
     print(
-        f"OK : version {contenu['version']}, {len(rappels)} rappels "
-        f"({verifies} vérifiés)."
+        f"OK : version {contenu['version']}, {len(contenu['rappels'])} rappels, "
+        f"{len(contenu.get('messages', []))} messages ({verifies} vérifiés)."
     )
     return 0
 
