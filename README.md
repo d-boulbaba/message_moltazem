@@ -88,6 +88,33 @@ notification). Exception : dans `notifVendredi`, `notifBilan` et
 modifier le texte, pas en ajouter. Le validateur refuse une variable
 manquante ou inconnue.
 
+## Section `adhkar` : adhkar après la prière, du matin et du soir
+
+```json
+{
+  "code": "A3",
+  "ar": "سُبْحَانَ اللَّهِ",
+  "fr": "Gloire à Allah.",
+  "en": "Glory be to Allah.",
+  "repetitions": 33,
+  "moments": ["apresPriere"],
+  "prieres": null,
+  "source": { "ar": "رواه مسلم", "fr": "Muslim", "en": "Muslim" }
+}
+```
+
+| Champ | Rôle |
+|---|---|
+| `code` | Repère unique parmi les adhkar : `A` après la prière, `M` matin (ou matin et soir), `S` soir seulement, suivi d'un numéro. |
+| `ar`, `fr`, `en` | Texte arabe et son sens (1500 caractères au plus). |
+| `repetitions` | Nombre de fois (1 à 1000) : le compteur de l'écran part de là. |
+| `moments` | Un ou plusieurs parmi `apresPriere`, `matin`, `soir`. |
+| `prieres` | Après la prière seulement : `null` = après toutes, sinon la liste (ex. `["Fajr", "Maghrib"]` pour les mu'awwidhat × 3). |
+| `source` | Référence dans les trois langues, ou `null`. |
+
+L'ordre du fichier est l'ordre d'affichage. Si la section est absente ou
+vide, l'application garde ses adhkar intégrés.
+
 ## Ce que fait l'application
 
 - Une fois par jour, elle télécharge `messages.json` et regarde `version`.
@@ -95,7 +122,7 @@ manquante ou inconnue.
   fichier **remplace** l'ancienne (un message supprimé ici disparaît).
 - Même version, fichier invalide ou pas d'internet : rien ne change.
 - Une catégorie absente ou vide : l'application utilise ses messages
-  intégrés pour cette catégorie.
+  intégrés pour cette catégorie (de même pour `adhkar`).
 - Les notifications déjà programmées gardent leur texte jusqu'à la
   prochaine ouverture de l'application.
 

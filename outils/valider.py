@@ -15,6 +15,10 @@ USAGES = {"notifEntree", "notifManquee", "carteDuJour"}
 PRIERES = {"Fajr", "Dhuhr", "Asr", "Maghrib", "Isha"}
 LANGUES = ("ar", "fr", "en")
 LONGUEUR_MAX = 400
+LONGUEUR_MAX_DHIKR = 1500
+REPETITIONS_MAX = 1000
+ADHKAR_MAX = 500
+MOMENTS = {"apresPriere", "matin", "soir"}
 RAPPELS_MAX = 500
 MESSAGES_MAX = 500
 # Variables remplacées par l'application, par catégorie de message : un texte
@@ -101,6 +105,55 @@ def erreurs(contenu):
             yield f"{ou} : « prieres » null ou parmi {sorted(PRIERES)}"
 
     yield from _messages(contenu.get("messages"))
+    yield from _adhkar(contenu.get("adhkar"))
+
+
+def _adhkar(adhkar):
+    if adhkar is None:
+        return
+    if not isinstance(adhkar, list):
+        yield "« adhkar » doit être une liste"
+        return
+    if len(adhkar) > ADHKAR_MAX:
+        yield f"au plus {ADHKAR_MAX} adhkar"
+    vus = set()
+    for i, d in enumerate(adhkar):
+        ou = f"dhikr n° {i + 1}"
+        if not isinstance(d, dict):
+            yield f"{ou} : doit être un objet"
+            continue
+        code = d.get("code")
+        if not isinstance(code, str) or not CODE.match(code):
+            yield f"{ou} : « code » invalide (ex. A1, M3, S2)"
+        elif code in vus:
+            yield f"{ou} : code {code} en double"
+        else:
+            vus.add(code)
+            ou = f"dhikr {code}"
+        for langue in LANGUES:
+            yield from _texte(d.get(langue), f"{ou}.{langue}", LONGUEUR_MAX_DHIKR)
+        repetitions = d.get("repetitions")
+        if (
+            not isinstance(repetitions, int)
+            or isinstance(repetitions, bool)
+            or not 1 <= repetitions <= REPETITIONS_MAX
+        ):
+            yield f"{ou} : « repetitions » entier de 1 à {REPETITIONS_MAX}"
+        moments = d.get("moments")
+        if not isinstance(moments, list) or not moments or not set(moments) <= MOMENTS:
+            yield f"{ou} : « moments » parmi {sorted(MOMENTS)}"
+        prieres = d.get("prieres")
+        if prieres is not None and (
+            not isinstance(prieres, list) or not set(prieres) <= PRIERES
+        ):
+            yield f"{ou} : « prieres » null ou parmi {sorted(PRIERES)}"
+        source = d.get("source")
+        if source is not None:
+            if not isinstance(source, dict):
+                yield f"{ou} : « source » doit être un objet ou null"
+            else:
+                for langue in LANGUES:
+                    yield from _texte(source.get(langue), f"{ou}.source.{langue}")
 
 
 def _messages(messages):
@@ -145,11 +198,11 @@ def _messages(messages):
                     )
 
 
-def _texte(valeur, ou):
+def _texte(valeur, ou, longueur_max=LONGUEUR_MAX):
     if not isinstance(valeur, str) or not valeur.strip():
         yield f"{ou} : texte manquant"
-    elif len(valeur) > LONGUEUR_MAX:
-        yield f"{ou} : plus de {LONGUEUR_MAX} caractères"
+    elif len(valeur) > longueur_max:
+        yield f"{ou} : plus de {longueur_max} caractères"
     elif INTERDIT.search(valeur):
         yield f"{ou} : liens et balises interdits"
 
@@ -170,7 +223,8 @@ def main():
         return 1
     print(
         f"OK : version {contenu['version']}, {len(contenu['rappels'])} rappels, "
-        f"{len(contenu.get('messages', []))} messages."
+        f"{len(contenu.get('messages', []))} messages, "
+        f"{len(contenu.get('adhkar') or [])} adhkar."
     )
     return 0
 
