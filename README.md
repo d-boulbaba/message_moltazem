@@ -93,6 +93,7 @@ manquante ou inconnue.
 ```json
 {
   "code": "A3",
+  "titre": { "ar": "التسبيح", "fr": "Le tasbih", "en": "Tasbih" },
   "ar": "سُبْحَانَ اللَّهِ",
   "fr": "Gloire à Allah.",
   "en": "Glory be to Allah.",
@@ -106,6 +107,7 @@ manquante ou inconnue.
 | Champ | Rôle |
 |---|---|
 | `code` | Repère unique parmi les adhkar : `A` après la prière, `M` matin (ou matin et soir), `S` soir seulement, suivi d'un numéro. |
+| `titre` | Titre affiché en haut de la carte, dans les trois langues (ex. « Ayat al-Koursi », « Sayyid al-Istighfar »), ou `null`. |
 | `ar`, `fr`, `en` | Texte arabe et son sens (1500 caractères au plus). |
 | `repetitions` | Nombre de fois (1 à 1000) : le compteur de l'écran part de là. |
 | `moments` | Un ou plusieurs parmi `apresPriere`, `matin`, `soir`. |

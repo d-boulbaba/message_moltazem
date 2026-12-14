@@ -147,13 +147,15 @@ def _adhkar(adhkar):
             not isinstance(prieres, list) or not set(prieres) <= PRIERES
         ):
             yield f"{ou} : « prieres » null ou parmi {sorted(PRIERES)}"
-        source = d.get("source")
-        if source is not None:
-            if not isinstance(source, dict):
-                yield f"{ou} : « source » doit être un objet ou null"
-            else:
-                for langue in LANGUES:
-                    yield from _texte(source.get(langue), f"{ou}.source.{langue}")
+        for champ in ("titre", "source"):
+            valeur = d.get(champ)
+            if valeur is None:
+                continue
+            if not isinstance(valeur, dict):
+                yield f"{ou} : « {champ} » doit être un objet ou null"
+                continue
+            for langue in LANGUES:
+                yield from _texte(valeur.get(langue), f"{ou}.{champ}.{langue}")
 
 
 def _messages(messages):

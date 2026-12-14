@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "version": 2,
+  "version": 3,
   "rappels": [
     {
       "code": "V1",
@@ -685,6 +685,11 @@
   "adhkar": [
     {
       "code": "A1",
+      "titre": {
+        "ar": "الاستغفار و«اللهم أنت السلام»",
+        "fr": "L'istighfar et « Allahumma anta as-Salam »",
+        "en": "Istighfar and \"Allahumma anta as-Salam\""
+      },
       "ar": "أَسْتَغْفِرُ اللَّهَ (٣)، اللَّهُمَّ أَنْتَ السَّلَامُ وَمِنْكَ السَّلَامُ، تَبَارَكْتَ يَا ذَا الْجَلَالِ وَالْإِكْرَامِ",
       "fr": "Je demande pardon à Allah (3 fois). Ô Allah, Tu es la Paix et de Toi vient la paix. Béni sois-Tu, ô Détenteur de la majesté et de la générosité.",
       "en": "I seek Allah's forgiveness (3 times). O Allah, You are Peace and from You comes peace. Blessed are You, O Possessor of majesty and honour.",
@@ -701,6 +706,11 @@
     },
     {
       "code": "A2",
+      "titre": {
+        "ar": "التهليل و«اللهم لا مانع لما أعطيت»",
+        "fr": "Le tahlil et « Nul ne retient ce que Tu donnes »",
+        "en": "Tahlil and \"None can withhold what You give\""
+      },
       "ar": "لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ، اللَّهُمَّ لَا مَانِعَ لِمَا أَعْطَيْتَ، وَلَا مُعْطِيَ لِمَا مَنَعْتَ، وَلَا يَنْفَعُ ذَا الْجَدِّ مِنْكَ الْجَدُّ",
       "fr": "Nul dieu hormis Allah, Seul, sans associé ; à Lui la royauté et la louange, et Il est capable de toute chose. Ô Allah, nul ne retient ce que Tu donnes, nul ne donne ce que Tu retiens, et la fortune ne sert à rien à son possesseur auprès de Toi.",
       "en": "None has the right to be worshipped but Allah alone, without partner; His is the dominion and the praise, and He is able to do all things. O Allah, none can withhold what You give, none can give what You withhold, and no wealth avails its owner against You.",
@@ -717,6 +727,11 @@
     },
     {
       "code": "A3",
+      "titre": {
+        "ar": "التسبيح",
+        "fr": "Le tasbih",
+        "en": "Tasbih"
+      },
       "ar": "سُبْحَانَ اللَّهِ",
       "fr": "Gloire à Allah.",
       "en": "Glory be to Allah.",
@@ -733,6 +748,11 @@
     },
     {
       "code": "A4",
+      "titre": {
+        "ar": "التحميد",
+        "fr": "Le tahmid",
+        "en": "Tahmid"
+      },
       "ar": "الْحَمْدُ لِلَّهِ",
       "fr": "Louange à Allah.",
       "en": "Praise be to Allah.",
@@ -749,6 +769,11 @@
     },
     {
       "code": "A5",
+      "titre": {
+        "ar": "التكبير",
+        "fr": "Le takbir",
+        "en": "Takbir"
+      },
       "ar": "اللَّهُ أَكْبَرُ",
       "fr": "Allah est le plus grand.",
       "en": "Allah is the Greatest.",
@@ -765,6 +790,11 @@
     },
     {
       "code": "A6",
+      "titre": {
+        "ar": "تمام المئة",
+        "fr": "Pour compléter la centaine",
+        "en": "Completing the hundred"
+      },
       "ar": "لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ",
       "fr": "Nul dieu hormis Allah, Seul, sans associé ; à Lui la royauté et la louange, et Il est capable de toute chose (pour compléter la centaine).",
       "en": "None has the right to be worshipped but Allah alone, without partner; His is the dominion and the praise, and He is able to do all things (to complete one hundred).",
@@ -781,6 +811,11 @@
     },
     {
       "code": "A7",
+      "titre": {
+        "ar": "آية الكرسي",
+        "fr": "Ayat al-Koursi",
+        "en": "Ayat al-Kursi"
+      },
       "ar": "اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ ۚ لَا تَأْخُذُهُ سِنَةٌ وَلَا نَوْمٌ ۚ لَّهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ ۗ مَن ذَا الَّذِي يَشْفَعُ عِندَهُ إِلَّا بِإِذْنِهِ ۚ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ ۖ وَلَا يُحِيطُونَ بِشَيْءٍ مِّنْ عِلْمِهِ إِلَّا بِمَا شَاءَ ۚ وَسِعَ كُرْسِيُّهُ السَّمَاوَاتِ وَالْأَرْضَ ۖ وَلَا يَئُودُهُ حِفْظُهُمَا ۚ وَهُوَ الْعَلِيُّ الْعَظِيمُ",
       "fr": "Ayat al-Koursi (le verset du Trône).",
       "en": "Ayat al-Kursi (the Verse of the Throne).",
@@ -799,6 +834,11 @@
     },
     {
       "code": "A8",
+      "titre": {
+        "ar": "المعوذات",
+        "fr": "Les sourates protectrices (al-Mu'awwidhat)",
+        "en": "The protective surahs (al-Mu'awwidhat)"
+      },
       "ar": "قُلْ هُوَ اللَّهُ أَحَدٌ ۝ اللَّهُ الصَّمَدُ ۝ لَمْ يَلِدْ وَلَمْ يُولَدْ ۝ وَلَمْ يَكُن لَّهُ كُفُوًا أَحَدٌ\nقُلْ أَعُوذُ بِرَبِّ الْفَلَقِ ۝ مِن شَرِّ مَا خَلَقَ ۝ وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ ۝ وَمِن شَرِّ النَّفَّاثَاتِ فِي الْعُقَدِ ۝ وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ\nقُلْ أَعُوذُ بِرَبِّ النَّاسِ ۝ مَلِكِ النَّاسِ ۝ إِلَٰهِ النَّاسِ ۝ مِن شَرِّ الْوَسْوَاسِ الْخَنَّاسِ ۝ الَّذِي يُوَسْوِسُ فِي صُدُورِ النَّاسِ ۝ مِنَ الْجِنَّةِ وَالنَّاسِ",
       "fr": "Sourates al-Ikhlas, al-Falaq et an-Nas.",
       "en": "Surahs al-Ikhlas, al-Falaq and an-Nas.",
@@ -819,6 +859,11 @@
     },
     {
       "code": "A9",
+      "titre": {
+        "ar": "المعوذات",
+        "fr": "Les sourates protectrices (al-Mu'awwidhat)",
+        "en": "The protective surahs (al-Mu'awwidhat)"
+      },
       "ar": "قُلْ هُوَ اللَّهُ أَحَدٌ ۝ اللَّهُ الصَّمَدُ ۝ لَمْ يَلِدْ وَلَمْ يُولَدْ ۝ وَلَمْ يَكُن لَّهُ كُفُوًا أَحَدٌ\nقُلْ أَعُوذُ بِرَبِّ الْفَلَقِ ۝ مِن شَرِّ مَا خَلَقَ ۝ وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ ۝ وَمِن شَرِّ النَّفَّاثَاتِ فِي الْعُقَدِ ۝ وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ\nقُلْ أَعُوذُ بِرَبِّ النَّاسِ ۝ مَلِكِ النَّاسِ ۝ إِلَٰهِ النَّاسِ ۝ مِن شَرِّ الْوَسْوَاسِ الْخَنَّاسِ ۝ الَّذِي يُوَسْوِسُ فِي صُدُورِ النَّاسِ ۝ مِنَ الْجِنَّةِ وَالنَّاسِ",
       "fr": "Sourates al-Ikhlas, al-Falaq et an-Nas (3 fois après Fajr et Maghrib).",
       "en": "Surahs al-Ikhlas, al-Falaq and an-Nas (3 times after Fajr and Maghrib).",
@@ -838,6 +883,11 @@
     },
     {
       "code": "M1",
+      "titre": {
+        "ar": "المعوذات",
+        "fr": "Les sourates protectrices (al-Mu'awwidhat)",
+        "en": "The protective surahs (al-Mu'awwidhat)"
+      },
       "ar": "قُلْ هُوَ اللَّهُ أَحَدٌ ۝ اللَّهُ الصَّمَدُ ۝ لَمْ يَلِدْ وَلَمْ يُولَدْ ۝ وَلَمْ يَكُن لَّهُ كُفُوًا أَحَدٌ\nقُلْ أَعُوذُ بِرَبِّ الْفَلَقِ ۝ مِن شَرِّ مَا خَلَقَ ۝ وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ ۝ وَمِن شَرِّ النَّفَّاثَاتِ فِي الْعُقَدِ ۝ وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ\nقُلْ أَعُوذُ بِرَبِّ النَّاسِ ۝ مَلِكِ النَّاسِ ۝ إِلَٰهِ النَّاسِ ۝ مِن شَرِّ الْوَسْوَاسِ الْخَنَّاسِ ۝ الَّذِي يُوَسْوِسُ فِي صُدُورِ النَّاسِ ۝ مِنَ الْجِنَّةِ وَالنَّاسِ",
       "fr": "Sourates al-Ikhlas, al-Falaq et an-Nas.",
       "en": "Surahs al-Ikhlas, al-Falaq and an-Nas.",
@@ -855,6 +905,11 @@
     },
     {
       "code": "M2",
+      "titre": {
+        "ar": "«أصبحنا وأصبح الملك لله»",
+        "fr": "« Asbahna wa asbaha l-mulku lillah »",
+        "en": "\"Asbahna wa asbaha l-mulku lillah\""
+      },
       "ar": "أَصْبَحْنَا وَأَصْبَحَ الْمُلْكُ لِلَّهِ، وَالْحَمْدُ لِلَّهِ، لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ، رَبِّ أَسْأَلُكَ خَيْرَ مَا فِي هَٰذَا الْيَوْمِ وَخَيْرَ مَا بَعْدَهُ، وَأَعُوذُ بِكَ مِنْ شَرِّ مَا فِي هَٰذَا الْيَوْمِ وَشَرِّ مَا بَعْدَهُ، رَبِّ أَعُوذُ بِكَ مِنَ الْكَسَلِ وَسُوءِ الْكِبَرِ، رَبِّ أَعُوذُ بِكَ مِنْ عَذَابٍ فِي النَّارِ وَعَذَابٍ فِي الْقَبْرِ",
       "fr": "Nous voici au matin, et la royauté appartient à Allah ; louange à Allah… Seigneur, je Te demande le bien de ce jour et de ce qui le suit, et je cherche refuge auprès de Toi contre le mal de ce jour et de ce qui le suit ; contre la paresse et les maux de la vieillesse ; contre un châtiment dans le Feu et dans la tombe.",
       "en": "We have reached the morning and the dominion belongs to Allah; praise be to Allah… My Lord, I ask You for the good of this day and what follows it, and seek refuge in You from its evil and what follows it; from laziness and the misery of old age; from punishment in the Fire and in the grave.",
@@ -871,6 +926,11 @@
     },
     {
       "code": "S2",
+      "titre": {
+        "ar": "«أمسينا وأمسى الملك لله»",
+        "fr": "« Amsayna wa amsa l-mulku lillah »",
+        "en": "\"Amsayna wa amsa l-mulku lillah\""
+      },
       "ar": "أَمْسَيْنَا وَأَمْسَى الْمُلْكُ لِلَّهِ، وَالْحَمْدُ لِلَّهِ، لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ، رَبِّ أَسْأَلُكَ خَيْرَ مَا فِي هَٰذِهِ اللَّيْلَةِ وَخَيْرَ مَا بَعْدَهَا، وَأَعُوذُ بِكَ مِنْ شَرِّ مَا فِي هَٰذِهِ اللَّيْلَةِ وَشَرِّ مَا بَعْدَهَا، رَبِّ أَعُوذُ بِكَ مِنَ الْكَسَلِ وَسُوءِ الْكِبَرِ، رَبِّ أَعُوذُ بِكَ مِنْ عَذَابٍ فِي النَّارِ وَعَذَابٍ فِي الْقَبْرِ",
       "fr": "Nous voici au soir, et la royauté appartient à Allah ; louange à Allah… Seigneur, je Te demande le bien de cette nuit et de ce qui la suit, et je cherche refuge auprès de Toi contre le mal de cette nuit et de ce qui la suit ; contre la paresse et les maux de la vieillesse ; contre un châtiment dans le Feu et dans la tombe.",
       "en": "We have reached the evening and the dominion belongs to Allah; praise be to Allah… My Lord, I ask You for the good of this night and what follows it, and seek refuge in You from its evil and what follows it; from laziness and the misery of old age; from punishment in the Fire and in the grave.",
@@ -887,6 +947,11 @@
     },
     {
       "code": "M3",
+      "titre": {
+        "ar": "«اللهم بك أصبحنا»",
+        "fr": "« Allahumma bika asbahna »",
+        "en": "\"Allahumma bika asbahna\""
+      },
       "ar": "اللَّهُمَّ بِكَ أَصْبَحْنَا، وَبِكَ أَمْسَيْنَا، وَبِكَ نَحْيَا، وَبِكَ نَمُوتُ، وَإِلَيْكَ النُّشُورُ",
       "fr": "Ô Allah, c'est par Toi que nous atteignons le matin et le soir, par Toi que nous vivons et mourons, et vers Toi est la résurrection.",
       "en": "O Allah, by You we enter the morning and the evening, by You we live and die, and to You is the resurrection.",
@@ -903,6 +968,11 @@
     },
     {
       "code": "S3",
+      "titre": {
+        "ar": "«اللهم بك أمسينا»",
+        "fr": "« Allahumma bika amsayna »",
+        "en": "\"Allahumma bika amsayna\""
+      },
       "ar": "اللَّهُمَّ بِكَ أَمْسَيْنَا، وَبِكَ أَصْبَحْنَا، وَبِكَ نَحْيَا، وَبِكَ نَمُوتُ، وَإِلَيْكَ الْمَصِيرُ",
       "fr": "Ô Allah, c'est par Toi que nous atteignons le soir et le matin, par Toi que nous vivons et mourons, et vers Toi est le retour.",
       "en": "O Allah, by You we enter the evening and the morning, by You we live and die, and to You is the return.",
@@ -919,6 +989,11 @@
     },
     {
       "code": "M4",
+      "titre": {
+        "ar": "سيد الاستغفار",
+        "fr": "Sayyid al-Istighfar (le maître de l'istighfar)",
+        "en": "Sayyid al-Istighfar (the best istighfar)"
+      },
       "ar": "اللَّهُمَّ أَنْتَ رَبِّي لَا إِلَٰهَ إِلَّا أَنْتَ، خَلَقْتَنِي وَأَنَا عَبْدُكَ، وَأَنَا عَلَىٰ عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ، أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ، أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَيَّ، وَأَبُوءُ بِذَنْبِي فَاغْفِرْ لِي، فَإِنَّهُ لَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ",
       "fr": "Le maître des demandes de pardon : Ô Allah, Tu es mon Seigneur, nul dieu hormis Toi ; Tu m'as créé et je suis Ton serviteur… Pardonne-moi, car nul ne pardonne les péchés hormis Toi.",
       "en": "The master supplication for forgiveness: O Allah, You are my Lord, none has the right to be worshipped but You; You created me and I am Your servant… Forgive me, for none forgives sins but You.",
@@ -936,6 +1011,11 @@
     },
     {
       "code": "M5",
+      "titre": {
+        "ar": "«بسم الله الذي لا يضر مع اسمه شيء»",
+        "fr": "La protection par le nom d'Allah",
+        "en": "Protection by the name of Allah"
+      },
       "ar": "بِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ وَهُوَ السَّمِيعُ الْعَلِيمُ",
       "fr": "Au nom d'Allah, avec le nom duquel rien ne peut nuire sur terre ni dans le ciel, et Il est Celui qui entend tout et sait tout.",
       "en": "In the name of Allah, with whose name nothing on earth or in the heavens can cause harm, and He is the All-Hearing, the All-Knowing.",
@@ -953,6 +1033,11 @@
     },
     {
       "code": "M6",
+      "titre": {
+        "ar": "«رضيت بالله ربًا»",
+        "fr": "« Raditu billahi rabban »",
+        "en": "\"Raditu billahi rabban\""
+      },
       "ar": "رَضِيتُ بِاللَّهِ رَبًّا، وَبِالْإِسْلَامِ دِينًا، وَبِمُحَمَّدٍ ﷺ نَبِيًّا",
       "fr": "Je suis satisfait d'Allah comme Seigneur, de l'islam comme religion et de Muhammad ﷺ comme prophète.",
       "en": "I am pleased with Allah as Lord, Islam as religion and Muhammad ﷺ as prophet.",
@@ -970,6 +1055,11 @@
     },
     {
       "code": "M7",
+      "titre": {
+        "ar": "«حسبي الله»",
+        "fr": "La confiance en Allah (« Hasbiya Allah »)",
+        "en": "Trust in Allah (\"Hasbiya Allah\")"
+      },
       "ar": "حَسْبِيَ اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ، عَلَيْهِ تَوَكَّلْتُ وَهُوَ رَبُّ الْعَرْشِ الْعَظِيمِ",
       "fr": "Allah me suffit, nul dieu hormis Lui ; en Lui je place ma confiance, et Il est le Seigneur du Trône immense.",
       "en": "Allah is sufficient for me, none has the right to be worshipped but Him; in Him I put my trust, and He is the Lord of the Mighty Throne.",
@@ -987,6 +1077,11 @@
     },
     {
       "code": "M8",
+      "titre": {
+        "ar": "«يا حي يا قيوم»",
+        "fr": "« Ya Hayy, ya Qayyum »",
+        "en": "\"Ya Hayy, ya Qayyum\""
+      },
       "ar": "يَا حَيُّ يَا قَيُّومُ بِرَحْمَتِكَ أَسْتَغِيثُ، أَصْلِحْ لِي شَأْنِي كُلَّهُ، وَلَا تَكِلْنِي إِلَىٰ نَفْسِي طَرْفَةَ عَيْنٍ",
       "fr": "Ô Vivant, ô Subsistant par Toi-même, j'implore secours par Ta miséricorde : arrange toutes mes affaires et ne me confie pas à moi-même, ne serait-ce qu'un clin d'œil.",
       "en": "O Ever-Living, O Self-Sustaining, by Your mercy I seek help: set right all my affairs and do not leave me to myself even for the blink of an eye.",
@@ -1004,6 +1099,11 @@
     },
     {
       "code": "S4",
+      "titre": {
+        "ar": "«أعوذ بكلمات الله التامات»",
+        "fr": "La protection par les paroles parfaites d'Allah",
+        "en": "Refuge in Allah's perfect words"
+      },
       "ar": "أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ",
       "fr": "Je cherche refuge dans les paroles parfaites d'Allah contre le mal de ce qu'Il a créé.",
       "en": "I seek refuge in the perfect words of Allah from the evil of what He has created.",
@@ -1020,6 +1120,11 @@
     },
     {
       "code": "M9",
+      "titre": {
+        "ar": "«سبحان الله وبحمده»",
+        "fr": "« Subhan Allah wa bihamdih »",
+        "en": "\"Subhan Allah wa bihamdih\""
+      },
       "ar": "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ",
       "fr": "Gloire et louange à Allah.",
       "en": "Glory and praise be to Allah.",
@@ -1037,6 +1142,11 @@
     },
     {
       "code": "M10",
+      "titre": {
+        "ar": "الصلاة على النبي ﷺ",
+        "fr": "La prière sur le Prophète ﷺ",
+        "en": "Blessings upon the Prophet ﷺ"
+      },
       "ar": "اللَّهُمَّ صَلِّ وَسَلِّمْ عَلَىٰ نَبِيِّنَا مُحَمَّدٍ",
       "fr": "Ô Allah, prie sur notre Prophète Muhammad et salue-le.",
       "en": "O Allah, send prayers and peace upon our Prophet Muhammad.",
