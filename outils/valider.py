@@ -147,7 +147,7 @@ def _adhkar(adhkar):
             not isinstance(prieres, list) or not set(prieres) <= PRIERES
         ):
             yield f"{ou} : « prieres » null ou parmi {sorted(PRIERES)}"
-        for champ in ("titre", "source"):
+        for champ in ("titre", "source", "fadl"):
             valeur = d.get(champ)
             if valeur is None:
                 continue

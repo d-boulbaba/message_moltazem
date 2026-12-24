@@ -113,6 +113,7 @@ manquante ou inconnue.
 | `moments` | Un ou plusieurs parmi `apresPriere`, `matin`, `soir`. |
 | `prieres` | Après la prière seulement : `null` = après toutes, sinon la liste (ex. `["Fajr", "Maghrib"]` pour les mu'awwidhat × 3). |
 | `source` | Référence dans les trois langues, ou `null`. |
+| `fadl` | Bienfait promis à qui le dit (hadith et sa référence), dans les trois langues, ou `null`. Affiché sous le texte. |
 
 L'ordre du fichier est l'ordre d'affichage. Si la section est absente ou
 vide, l'application garde ses adhkar intégrés.

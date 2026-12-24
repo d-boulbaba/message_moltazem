@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "version": 3,
+  "version": 4,
   "rappels": [
     {
       "code": "V1",
@@ -702,7 +702,8 @@
         "ar": "رواه مسلم",
         "fr": "Muslim",
         "en": "Muslim"
-      }
+      },
+      "fadl": null
     },
     {
       "code": "A2",
@@ -723,7 +724,8 @@
         "ar": "متفق عليه",
         "fr": "Bukhari et Muslim",
         "en": "Bukhari and Muslim"
-      }
+      },
+      "fadl": null
     },
     {
       "code": "A3",
@@ -744,6 +746,11 @@
         "ar": "رواه مسلم",
         "fr": "Muslim",
         "en": "Muslim"
+      },
+      "fadl": {
+        "ar": "من سبّح ثلاثًا وثلاثين، وحمد ثلاثًا وثلاثين، وكبّر ثلاثًا وثلاثين، وختم المئة بـ«لا إله إلا الله وحده لا شريك له…»: «غُفِرَتْ خَطَايَاهُ وَإِنْ كَانَتْ مِثْلَ زَبَدِ الْبَحْرِ» (رواه مسلم)",
+        "fr": "33 tasbih, 33 tahmid, 33 takbir, puis la centaine complétée par « Nul dieu hormis Allah, Seul… » : « ses péchés sont pardonnés, même s'ils sont comme l'écume de la mer » (Muslim).",
+        "en": "Saying 33 tasbih, 33 tahmid, 33 takbir and completing the hundred with \"None has the right to be worshipped but Allah alone…\": \"his sins are forgiven even if they are like the foam of the sea\" (Muslim)."
       }
     },
     {
@@ -765,6 +772,11 @@
         "ar": "رواه مسلم",
         "fr": "Muslim",
         "en": "Muslim"
+      },
+      "fadl": {
+        "ar": "من سبّح ثلاثًا وثلاثين، وحمد ثلاثًا وثلاثين، وكبّر ثلاثًا وثلاثين، وختم المئة بـ«لا إله إلا الله وحده لا شريك له…»: «غُفِرَتْ خَطَايَاهُ وَإِنْ كَانَتْ مِثْلَ زَبَدِ الْبَحْرِ» (رواه مسلم)",
+        "fr": "33 tasbih, 33 tahmid, 33 takbir, puis la centaine complétée par « Nul dieu hormis Allah, Seul… » : « ses péchés sont pardonnés, même s'ils sont comme l'écume de la mer » (Muslim).",
+        "en": "Saying 33 tasbih, 33 tahmid, 33 takbir and completing the hundred with \"None has the right to be worshipped but Allah alone…\": \"his sins are forgiven even if they are like the foam of the sea\" (Muslim)."
       }
     },
     {
@@ -786,6 +798,11 @@
         "ar": "رواه مسلم",
         "fr": "Muslim",
         "en": "Muslim"
+      },
+      "fadl": {
+        "ar": "من سبّح ثلاثًا وثلاثين، وحمد ثلاثًا وثلاثين، وكبّر ثلاثًا وثلاثين، وختم المئة بـ«لا إله إلا الله وحده لا شريك له…»: «غُفِرَتْ خَطَايَاهُ وَإِنْ كَانَتْ مِثْلَ زَبَدِ الْبَحْرِ» (رواه مسلم)",
+        "fr": "33 tasbih, 33 tahmid, 33 takbir, puis la centaine complétée par « Nul dieu hormis Allah, Seul… » : « ses péchés sont pardonnés, même s'ils sont comme l'écume de la mer » (Muslim).",
+        "en": "Saying 33 tasbih, 33 tahmid, 33 takbir and completing the hundred with \"None has the right to be worshipped but Allah alone…\": \"his sins are forgiven even if they are like the foam of the sea\" (Muslim)."
       }
     },
     {
@@ -807,6 +824,11 @@
         "ar": "رواه مسلم",
         "fr": "Muslim",
         "en": "Muslim"
+      },
+      "fadl": {
+        "ar": "من سبّح ثلاثًا وثلاثين، وحمد ثلاثًا وثلاثين، وكبّر ثلاثًا وثلاثين، وختم المئة بـ«لا إله إلا الله وحده لا شريك له…»: «غُفِرَتْ خَطَايَاهُ وَإِنْ كَانَتْ مِثْلَ زَبَدِ الْبَحْرِ» (رواه مسلم)",
+        "fr": "33 tasbih, 33 tahmid, 33 takbir, puis la centaine complétée par « Nul dieu hormis Allah, Seul… » : « ses péchés sont pardonnés, même s'ils sont comme l'écume de la mer » (Muslim).",
+        "en": "Saying 33 tasbih, 33 tahmid, 33 takbir and completing the hundred with \"None has the right to be worshipped but Allah alone…\": \"his sins are forgiven even if they are like the foam of the sea\" (Muslim)."
       }
     },
     {
@@ -830,6 +852,11 @@
         "ar": "سورة البقرة، الآية 255",
         "fr": "Coran, Al-Baqara 2:255",
         "en": "Quran, Al-Baqara 2:255"
+      },
+      "fadl": {
+        "ar": "بعد الصلاة: «مَنْ قَرَأَ آيَةَ الْكُرْسِيِّ دُبُرَ كُلِّ صَلَاةٍ مَكْتُوبَةٍ لَمْ يَمْنَعْهُ مِنْ دُخُولِ الْجَنَّةِ إِلَّا أَنْ يَمُوتَ» (رواه النسائي، وصححه الألباني). وفي الصباح والمساء: من قالها أُجير من الجن حتى يمسي، ومن قالها مساءً أُجير منهم حتى يصبح (رواه الحاكم، وصححه الألباني)",
+        "fr": "Après la prière : « Celui qui la récite après chaque prière obligatoire, seule la mort le sépare de l'entrée au Paradis » (an-Nasa'i, authentifié par al-Albani). Le matin et le soir : elle protège des djinns jusqu'au soir, ou jusqu'au matin (al-Hakim, authentifié par al-Albani).",
+        "en": "After prayer: \"Whoever recites it after every obligatory prayer, nothing prevents him from entering Paradise except death\" (an-Nasa'i, authenticated by al-Albani). Morning and evening: it protects from the jinn until the evening, or until the morning (al-Hakim, authenticated by al-Albani)."
       }
     },
     {
@@ -855,6 +882,11 @@
         "ar": "سور الإخلاص والفلق والناس",
         "fr": "Sourates al-Ikhlas, al-Falaq et an-Nas",
         "en": "Surahs al-Ikhlas, al-Falaq and an-Nas"
+      },
+      "fadl": {
+        "ar": "قال ﷺ عن «قُلْ هُوَ اللَّهُ أَحَدٌ»: «إِنَّهَا لَتَعْدِلُ ثُلُثَ الْقُرْآنِ» (رواه البخاري). وقال عن المعوذتين: «أَلَمْ تَرَ آيَاتٍ أُنْزِلَتِ اللَّيْلَةَ لَمْ يُرَ مِثْلُهُنَّ قَطُّ» (رواه مسلم)",
+        "fr": "Le Prophète ﷺ a dit d'al-Ikhlas : « Elle équivaut au tiers du Coran » (Bukhari) ; et des deux sourates protectrices : « N'as-tu pas vu des versets révélés cette nuit, dont on n'a jamais vu de pareils ? » (Muslim).",
+        "en": "The Prophet ﷺ said of al-Ikhlas: \"It is equal to a third of the Quran\" (Bukhari); and of the two protective surahs: \"Have you not seen verses revealed tonight, the like of which have never been seen?\" (Muslim)."
       }
     },
     {
@@ -879,6 +911,11 @@
         "ar": "رواه أبو داود والترمذي",
         "fr": "Abou Dawoud et at-Tirmidhi",
         "en": "Abu Dawud and at-Tirmidhi"
+      },
+      "fadl": {
+        "ar": "قال ﷺ: «قُلْ هُوَ اللَّهُ أَحَدٌ وَالْمُعَوِّذَتَيْنِ حِينَ تُمْسِي وَحِينَ تُصْبِحُ ثَلَاثَ مَرَّاتٍ تَكْفِيكَ مِنْ كُلِّ شَيْءٍ» (رواه أبو داود والترمذي)",
+        "fr": "« Récite al-Ikhlas et les deux sourates protectrices le soir et le matin, trois fois : elles te suffiront contre toute chose » (Abou Dawoud et at-Tirmidhi).",
+        "en": "\"Recite al-Ikhlas and the two protective surahs in the evening and the morning three times: they will suffice you against everything\" (Abu Dawud and at-Tirmidhi)."
       }
     },
     {
@@ -901,6 +938,11 @@
         "ar": "رواه أبو داود والترمذي",
         "fr": "Abou Dawoud et at-Tirmidhi",
         "en": "Abu Dawud and at-Tirmidhi"
+      },
+      "fadl": {
+        "ar": "قال ﷺ: «قُلْ هُوَ اللَّهُ أَحَدٌ وَالْمُعَوِّذَتَيْنِ حِينَ تُمْسِي وَحِينَ تُصْبِحُ ثَلَاثَ مَرَّاتٍ تَكْفِيكَ مِنْ كُلِّ شَيْءٍ» (رواه أبو داود والترمذي)",
+        "fr": "« Récite al-Ikhlas et les deux sourates protectrices le soir et le matin, trois fois : elles te suffiront contre toute chose » (Abou Dawoud et at-Tirmidhi).",
+        "en": "\"Recite al-Ikhlas and the two protective surahs in the evening and the morning three times: they will suffice you against everything\" (Abu Dawud and at-Tirmidhi)."
       }
     },
     {
@@ -922,7 +964,8 @@
         "ar": "رواه مسلم",
         "fr": "Muslim",
         "en": "Muslim"
-      }
+      },
+      "fadl": null
     },
     {
       "code": "S2",
@@ -943,7 +986,8 @@
         "ar": "رواه مسلم",
         "fr": "Muslim",
         "en": "Muslim"
-      }
+      },
+      "fadl": null
     },
     {
       "code": "M3",
@@ -964,7 +1008,8 @@
         "ar": "رواه الترمذي",
         "fr": "at-Tirmidhi",
         "en": "at-Tirmidhi"
-      }
+      },
+      "fadl": null
     },
     {
       "code": "S3",
@@ -985,7 +1030,8 @@
         "ar": "رواه الترمذي",
         "fr": "at-Tirmidhi",
         "en": "at-Tirmidhi"
-      }
+      },
+      "fadl": null
     },
     {
       "code": "M4",
@@ -1007,6 +1053,11 @@
         "ar": "رواه البخاري",
         "fr": "Bukhari",
         "en": "Bukhari"
+      },
+      "fadl": {
+        "ar": "«مَنْ قَالَهَا مِنَ النَّهَارِ مُوقِنًا بِهَا فَمَاتَ مِنْ يَوْمِهِ قَبْلَ أَنْ يُمْسِيَ فَهُوَ مِنْ أَهْلِ الْجَنَّةِ، وَمَنْ قَالَهَا مِنَ اللَّيْلِ وَهُوَ مُوقِنٌ بِهَا فَمَاتَ قَبْلَ أَنْ يُصْبِحَ فَهُوَ مِنْ أَهْلِ الْجَنَّةِ» (رواه البخاري)",
+        "fr": "« Celui qui la dit le jour, avec conviction, et meurt ce jour-là avant le soir, fait partie des gens du Paradis ; et celui qui la dit la nuit, avec conviction, et meurt avant le matin, fait partie des gens du Paradis » (Bukhari).",
+        "en": "\"Whoever says it during the day with firm faith and dies that day before evening is among the people of Paradise; and whoever says it at night with firm faith and dies before morning is among the people of Paradise\" (Bukhari)."
       }
     },
     {
@@ -1029,6 +1080,11 @@
         "ar": "رواه أبو داود والترمذي",
         "fr": "Abou Dawoud et at-Tirmidhi",
         "en": "Abu Dawud and at-Tirmidhi"
+      },
+      "fadl": {
+        "ar": "من قالها ثلاثًا في الصباح والمساء «لَمْ يَضُرَّهُ شَيْءٌ» (رواه أبو داود والترمذي)",
+        "fr": "Celui qui la dit trois fois le matin et le soir, « rien ne lui nuira » (Abou Dawoud et at-Tirmidhi).",
+        "en": "Whoever says it three times in the morning and evening, \"nothing will harm him\" (Abu Dawud and at-Tirmidhi)."
       }
     },
     {
@@ -1051,6 +1107,11 @@
         "ar": "رواه أبو داود",
         "fr": "Abou Dawoud",
         "en": "Abu Dawud"
+      },
+      "fadl": {
+        "ar": "من قالها «وَجَبَتْ لَهُ الْجَنَّةُ» (رواه أبو داود، وأصله في صحيح مسلم)",
+        "fr": "Celui qui la dit, « le Paradis lui est dû » (Abou Dawoud ; l'origine est dans Sahih Muslim).",
+        "en": "Whoever says it, \"Paradise becomes due to him\" (Abu Dawud; its origin is in Sahih Muslim)."
       }
     },
     {
@@ -1073,6 +1134,11 @@
         "ar": "رواه أبو داود",
         "fr": "Abou Dawoud",
         "en": "Abu Dawud"
+      },
+      "fadl": {
+        "ar": "من قالها حين يصبح وحين يمسي سبع مرات «كَفَاهُ اللَّهُ مَا أَهَمَّهُ» (رواه أبو داود موقوفًا على أبي الدرداء رضي الله عنه)",
+        "fr": "Celui qui la dit sept fois le matin et le soir, « Allah lui suffit contre ce qui le préoccupe » (Abou Dawoud, parole du compagnon Abou ad-Darda').",
+        "en": "Whoever says it seven times in the morning and evening, \"Allah will suffice him against what concerns him\" (Abu Dawud, as a saying of the Companion Abu ad-Darda')."
       }
     },
     {
@@ -1095,7 +1161,8 @@
         "ar": "رواه الحاكم وحسنه الألباني",
         "fr": "al-Hakim, jugé bon par al-Albani",
         "en": "al-Hakim, graded good by al-Albani"
-      }
+      },
+      "fadl": null
     },
     {
       "code": "S4",
@@ -1116,6 +1183,11 @@
         "ar": "رواه مسلم",
         "fr": "Muslim",
         "en": "Muslim"
+      },
+      "fadl": {
+        "ar": "قال ﷺ لرجل لدغته عقرب: «أَمَا لَوْ قُلْتَ حِينَ أَمْسَيْتَ: أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ، لَمْ تَضُرَّكَ» (رواه مسلم)",
+        "fr": "À un homme piqué par un scorpion, le Prophète ﷺ a dit : « Si tu avais dit au soir : “Je cherche refuge dans les paroles parfaites d'Allah contre le mal de ce qu'Il a créé”, il ne t'aurait pas nui » (Muslim).",
+        "en": "To a man stung by a scorpion, the Prophet ﷺ said: \"Had you said in the evening: 'I seek refuge in the perfect words of Allah from the evil of what He has created', it would not have harmed you\" (Muslim)."
       }
     },
     {
@@ -1138,6 +1210,11 @@
         "ar": "رواه مسلم",
         "fr": "Muslim",
         "en": "Muslim"
+      },
+      "fadl": {
+        "ar": "من قالها مئة مرة حين يصبح وحين يمسي: «لَمْ يَأْتِ أَحَدٌ يَوْمَ الْقِيَامَةِ بِأَفْضَلَ مِمَّا جَاءَ بِهِ، إِلَّا أَحَدٌ قَالَ مِثْلَ مَا قَالَ أَوْ زَادَ عَلَيْهِ» (رواه مسلم)",
+        "fr": "Celui qui la dit cent fois le matin et le soir : « personne n'apportera au Jour de la Résurrection mieux que lui, sauf celui qui en aura dit autant ou davantage » (Muslim).",
+        "en": "Whoever says it a hundred times in the morning and evening: \"no one will bring on the Day of Resurrection anything better, except one who said the same or more\" (Muslim)."
       }
     },
     {
@@ -1160,6 +1237,11 @@
         "ar": "رواه الطبراني وحسنه الألباني",
         "fr": "at-Tabarani, jugé bon par al-Albani",
         "en": "at-Tabarani, graded good by al-Albani"
+      },
+      "fadl": {
+        "ar": "«مَنْ صَلَّى عَلَيَّ حِينَ يُصْبِحُ عَشْرًا وَحِينَ يُمْسِي عَشْرًا أَدْرَكَتْهُ شَفَاعَتِي يَوْمَ الْقِيَامَةِ» (رواه الطبراني، وحسنه الألباني)",
+        "fr": "« Celui qui prie sur moi dix fois le matin et dix fois le soir obtiendra mon intercession au Jour de la Résurrection » (at-Tabarani, jugé bon par al-Albani).",
+        "en": "\"Whoever sends blessings upon me ten times in the morning and ten times in the evening will receive my intercession on the Day of Resurrection\" (at-Tabarani, graded good by al-Albani)."
       }
     }
   ]
